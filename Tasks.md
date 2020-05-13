@@ -3,13 +3,13 @@
 | Task name     | 
 | ------------- | 
 | maze2d-open-v0| 
-| maze2d-umaze-v0| 
-| maze2d-medium-v0 |
-| maze2d-large-v0 | 
+| maze2d-umaze-v1| 
+| maze2d-medium-v1 |
+| maze2d-large-v1 | 
 | maze2d-open-dense-v0| 
-| maze2d-umaze-dense-v0|
-| maze2d-medium-dense-v0 | 
-| maze2d-large-dense-v0 | 
+| maze2d-umaze-dense-v1|
+| maze2d-medium-dense-v1 | 
+| maze2d-large-dense-v1 | 
 
 The Maze2D domain involves moving force-actuated ball (along the X and Y axis) to a fixed target location. The observation consists of the (x, y) location and velocities.
 
