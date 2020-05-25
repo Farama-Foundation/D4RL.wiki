@@ -2,4 +2,6 @@ We have added new tasks on the kitchen environments located in d4rl/kitchen. The
 
 In order to evaluate a method on these environments, follow the installation instructions at https://github.com/google-research/relay-policy-learning, and we will soon update the setup in D4RL to include the installation of these environments. These environments are embedded in a gym-like interface as well, like other D4RL environments, and can be used similarly.
 
+The tasks are: ```kitchen-complete-v0``` (a dataset with only optimal demonstrations), ```kitchen-partial-v0``` (a dataset with some optimal trajectories that solve the task, and a large number of trajectories for other tasks) and ```kitchen-undirected-v0``` (a dataset with no trajectory that completely solves the desired task, but with sub-trajectories that solve parts of the desired task and can be assembled to obtain an optimal trajectory for the desired task).  
+
 [1] Gupta et al. Replay Policy Learning: Solving Long-Horizon Tasks via Imitation and Reinforcement Learning, CoRL 2019. Code at: https://github.com/google-research/relay-policy-learning
