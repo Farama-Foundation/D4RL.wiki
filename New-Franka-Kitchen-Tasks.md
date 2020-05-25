@@ -1,0 +1,5 @@
+We have added new tasks on the kitchen environments located in d4rl/kitchen. The kitchen environments were first proposed by [1], and involve controlling a Franka robot in a manipulation task located in a kitchen environment. The robot is supposed to manipulate several objects in a kitchen. The three datasets consist of different amounts of optimal trajectories that solve the task. The performance of existing offline RL methods is shown in the table at: https://drive.google.com/file/d/1oWf14mR988sgWY1waV0Y05FHFNFl_9xw/view?usp=sharin.
+
+In order to evaluate a method on these environments, follow the installation instructions at https://github.com/google-research/relay-policy-learning, and we will soon update the setup in D4RL to include the installation of these environments. These environments are embedded in a gym-like interface as well, like other D4RL environments, and can be used similarly.
+
+[1] Gupta et al. Replay Policy Learning: Solving Long-Horizon Tasks via Imitation and Reinforcement Learning, CoRL 2019. Code at: https://github.com/google-research/relay-policy-learning
