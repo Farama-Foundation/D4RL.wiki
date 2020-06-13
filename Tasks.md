@@ -97,3 +97,45 @@ There are 3 datasets for each environment.
 - Medium uses 1M samples from a policy trained to approximately 1/3 the performance of the expert.
 - Mixed uses the replay buffer of a policy trained up to the performance of the medium agent.
 - Medium-Expert uses a 50-50 split of medium and expert data.
+
+# Flow
+| Task name     | 
+| ------------- | 
+| flow-ring-random-v0| 
+| flow-ring-controller-v0| 
+| flow-merge-random-v0| 
+| flow-merge-controller-v0| 
+
+<img src="https://github.com/rail-berkeley/offline_rl/blob/assets/assets/flow_diagram_v2.png" width="300"/>
+
+The Flow environment involves controlling the acceleration of autonomous vehicles (1 in ring, up to 5 in merge) in order to maximize traffic flow. The two road configurations we include are shown above: a single-lane ring environment and a highway merge intersection. We also include two types of datasets - the "random" data conisists of random accelerations being commanded to the autonomous vehicle, and the "controller" data uses an intelligent driver model (IDM) in order to command accelerations.
+
+# FrankaKitchen
+| Task name     | 
+| ------------- | 
+| kitchen-complete-v0| 
+| kitchen-partial-v0| 
+| kitchen-mixed-v0| 
+
+<img src="https://github.com/rail-berkeley/offline_rl/blob/assets/assets/adept_franka_kitchen.png" width="300"/>
+
+The goal of the FrankaKitchen environment is to interact with the various objects in order to reach a desired state configuration. The objects you can interact with include the position of the kettle, flipping the light switch, opening and closing the microwave and cabinet doors, or sliding the other cabinet door. The desired goal configuration for all 3 tasks is to complete 4 subtasks: open the microwave, move the kettle, flip the light switch, and slide open the cabinet door. 3 datasets are included:
+- The complete dataset includes demonstrations of all 4 target subtasks being completed, in order.
+- The partial dataset includes other tasks being performed, but there are subtrajectories where the 4 target subtasks are completed in sequence.
+- The mixed dataset contains various subtasks being performed, but the 4 target subtasks are never completed in sequence together.
+
+# CARLA
+| Task name     | 
+| ------------- | 
+| carla-lane-v0| 
+| carla-town-v0| 
+
+<img src="https://github.com/rail-berkeley/offline_rl/blob/assets/assets/carla_town04.png" width="300"/>
+<img src="https://github.com/rail-berkeley/offline_rl/blob/assets/assets/carla_town03.png" width="220"/>
+
+We include tasks based on two map layouts within the CARLA simulator. Observations are provided as a 6912-dimensional vector, which can be reshaped into a (48, 48, 3)-dimensional RGB image.
+
+- carla-lane-v0 is a lane-keeping task in a figure 8 road layout (CARLA Town04). The dataset consists of a hand-coded lane-keep controller which drives continuously while avoiding crashes with other vehicles.
+- carla-town-v0 is a navigation task, where the vehicle must navigate to a target location. The dataset consists of the same lane-keeping controller from carla-lane-v0, except the vehicle makes random turns at intersections.
+
+There is some additional setup required for CARLA, which can be found [here](https://github.com/rail-berkeley/d4rl/wiki/CarlaSetup)
