@@ -138,4 +138,4 @@ We include tasks based on two map layouts within the CARLA simulator. Observatio
 - carla-lane-v0 is a lane-keeping task in a figure 8 road layout (CARLA Town04). The dataset consists of a hand-coded lane-keep controller which drives continuously while avoiding crashes with other vehicles.
 - carla-town-v0 is a navigation task, where the vehicle must navigate to a target location. The dataset consists of the same lane-keeping controller from carla-lane-v0, except the vehicle makes random turns at intersections.
 
-There is some additional setup required for CARLA, which can be found [here](https://github.com/rail-berkeley/d4rl/wiki/CarlaSetup)
+There is some additional setup required for CARLA, which can be found [here](https://github.com/rail-berkeley/d4rl/wiki/CARLA-Setup)
