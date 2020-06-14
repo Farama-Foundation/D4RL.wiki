@@ -129,13 +129,15 @@ The goal of the FrankaKitchen environment is to interact with the various object
 | ------------- | 
 | carla-lane-v0| 
 | carla-town-v0| 
+| carla-town-full-v0| 
 
 <img src="https://github.com/rail-berkeley/offline_rl/blob/assets/assets/carla_town04.png" width="300"/>
 <img src="https://github.com/rail-berkeley/offline_rl/blob/assets/assets/carla_town03.png" width="220"/>
 
 We include tasks based on two map layouts within the CARLA simulator. Observations are provided as a 6912-dimensional vector, which can be reshaped into a (48, 48, 3)-dimensional RGB image.
 
-- carla-lane-v0 is a lane-keeping task in a figure 8 road layout (CARLA Town04). The dataset consists of a hand-coded lane-keep controller which drives continuously while avoiding crashes with other vehicles.
-- carla-town-v0 is a navigation task, where the vehicle must navigate to a target location. The dataset consists of the same lane-keeping controller from carla-lane-v0, except the vehicle makes random turns at intersections.
+- carla-lane-v0 is a lane-keeping task in a figure 8 road layout (CARLA Town04). The dataset consists of a hand-coded lane-keep controller which drives continuously while avoiding crashes with other vehicles. The total size of the dataset is 100K images.
+- carla-town-v0 is a navigation task, where the vehicle must navigate to a target location. The dataset consists of the same lane-keeping controller from carla-lane-v0, except the vehicle makes random turns at intersections. The total size of the dataset is 100K images.
+- carla-town-full-v0 is the same task as carla-town-v0, except with an expanded dataset of 2 million images. Because this dataset cannot typically be loaded into memory at once, for this environment you can use the `env.get_dataset_chunk(int)` method to load part of the dataset at a time. The index you pass in ranges from 0 to 19 (inclusive), with each chunk of data loading in 100K images at a time.
 
 There is some additional setup required for CARLA, which can be found [here](https://github.com/rail-berkeley/d4rl/wiki/CARLA-Setup)
