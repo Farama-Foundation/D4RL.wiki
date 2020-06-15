@@ -79,23 +79,23 @@ There are 3 datasets for each environment.
 | halfcheetah-random-v0| 
 | halfcheetah-medium-v0| 
 | halfcheetah-expert-v0| 
-| halfcheetah-mixed-v0| 
+| halfcheetah-medium-replay-v0| 
 | halfcheetah-medium-expert-v0| 
 | walker2d-random-v0| 
 | walker2d-medium-v0| 
 | walker2d-expert-v0| 
-| walker2d-mixed-v0| 
+| walker2d-medium-replay-v0| 
 | walker2d-medium-expert-v0| 
 | hopper-random-v0| 
 | hopper-medium-v0| 
 | hopper-expert-v0| 
-| hopper-mixed-v0| 
+| hopper-medium-replay-v0| 
 | hopper-medium-expert-v0| 
 
 - Random uses 1M samples from a randomly initialized policy.
 - Expert uses 1M samples from a policy trained to completion with SAC.
 - Medium uses 1M samples from a policy trained to approximately 1/3 the performance of the expert.
-- Mixed uses the replay buffer of a policy trained up to the performance of the medium agent.
+- Medium-Replay uses the replay buffer of a policy trained up to the performance of the medium agent.
 - Medium-Expert uses a 50-50 split of medium and expert data.
 
 # Flow
