@@ -24,6 +24,8 @@ Policies are provided in two formats:
   - `[policy_name]_params.log_prob.onnx` takes as input (observations, gaussian noise) and outputs (actions, mean, log_std). The mean and log_std are the parameters of the gaussian before the tanh is applied.
   - `[policy_name]_params.sampler.onnx` takes as input (observations, actions) and outputs log_probs.
 
+A sample script for loading the ONNX files is the [OPE rollout script](https://github.com/rail-berkeley/d4rl/blob/master/scripts/ope_rollout.py). This script requires a separate installation of `onnx` and `onnxruntime`.
+
 ## Metrics
 
 The `d4rl.ope` module contains metrics for off-policy evaluation. Each metric takes in policy string ID (defined under then polic name column in the Tasks table), and can be computed using discounted or undiscounted returns by passing in a `discounted=True/False` flag. We provide the following metrics:
