@@ -2,7 +2,7 @@
 
 D4RL Currently supports off-policy evaluation on the following tasks:
 
-| Policy Name   | Environment Name | Returns (undiscounted) |
+| Policy Name   | Environment Name | Returns (undiscounted, 10-seed average) |
 | ------------- | ------------- | -------------|
 | cheetah-medium | halfcheetah-medium-v0 | 3985 |
 | cheetah-random | halfcheetah-random-v0 | -199 |
