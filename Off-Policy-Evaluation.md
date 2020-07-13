@@ -4,14 +4,17 @@ D4RL Currently supports off-policy evaluation on the following tasks:
 
 | Policy Name   | Environment Name | Returns (undiscounted, 10-seed average) |
 | ------------- | ------------- | -------------|
-| cheetah-medium | halfcheetah-medium-v0 | 3985 |
 | cheetah-random | halfcheetah-random-v0 | -199 |
+| cheetah-medium | halfcheetah-medium-v0 | 3985 |
+| cheetah-medium-high | halfcheetah-medium-v0 | 6751 |
 | cheetah | halfcheetah-expert-v0 | 12330 |
-| hopper-medium | hopper-medium-v0 | 2260 |
 | hopper-random | hopper-random-v0 | 1257 |
+| hopper-medium | hopper-medium-v0 | 2260 |
+| hopper-medium-high | hopper-medium-v0 | 3256 |
 | hopper | hopper-expert-v0 | 3624|
-| walker2d-medium | walker2d-medium-v0 | 2760 |
 | walker2d-random | walker2d-random-v0 | 896 |
+| walker2d-medium-low | walker2d-medium-v0 | 1555 |
+| walker2d-medium | walker2d-medium-v0 | 2760 |
 | walker2d | walker2d-expert-v0 | 4005 |
 
 ## Loading Policies
