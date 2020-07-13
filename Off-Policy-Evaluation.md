@@ -24,8 +24,8 @@ Policies can be downloaded from [http://rail.eecs.berkeley.edu/datasets/offline_
 Policies are provided in two formats:
 - `[policy_name]_params.pkl`: A pickle file (that can be loaded with joblib) that contains numpy arrays containing the network weights.
 - A pair of ONNX files: 
-  - `[policy_name]_params.log_prob.onnx` takes as input (observations, gaussian noise) and outputs (actions, mean, log_std). The mean and log_std are the parameters of the gaussian before the tanh is applied.
-  - `[policy_name]_params.sampler.onnx` takes as input (observations, actions) and outputs log_probs.
+  - `[policy_name]_params.sampler.onnx` takes as input (observations, gaussian noise) and outputs (actions, mean, log_std). The mean and log_std are the parameters of the gaussian before the tanh is applied.
+  - `[policy_name]_params.log_prob.onnx` takes as input (observations, actions) and outputs log_probs.
 
 A sample script for loading the ONNX files is the [OPE rollout script](https://github.com/rail-berkeley/d4rl/blob/master/scripts/ope_rollout.py). This script requires a separate installation of `onnx` and `onnxruntime`.
 
