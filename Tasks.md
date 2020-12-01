@@ -73,7 +73,7 @@ There are 3 datasets for each environment.
 - Cloned uses a 50-50 split between demonstration data and 2500 trajectories sampled from a behavioral cloned policy on the demonstrations. The demonstration trajectories are copied to match the number of behavioral cloned trajectories.
 - Expert uses 5000 trajectories sampled from an expert that solves the task, provided in the DAPG repository.
 
-The *-v0 datasets were used to generate the results reported in our whitepaper. However, the *-v1 datasets have improved metadata, 
+The *-v0 datasets were used to generate the results reported in our whitepaper and are included for backwards compatibility. However, the *-v1 datasets have improved metadata:
 * `infos/action_log_probs`: The log-probabilities for actions in the dataset. (expert dataset only).
 * Assorted information providing full environment state (`infos/qpos`, `infos/qvel`, and task-specific fields)
 * `metadata/policy/*`: Contains the weights of the policy used to collect the data. (expert dataset only)
@@ -103,7 +103,7 @@ The *-v0 datasets were used to generate the results reported in our whitepaper. 
 - Medium-Replay uses the replay buffer of a policy trained up to the performance of the medium agent.
 - Medium-Expert uses a 50-50 split of medium and expert data (2M samples total).
 
-The *-v0 datasets were used to generate the results reported in our whitepaper. However, the *-v1 datasets have improved metadata, 
+The *-v0 datasets were used to generate the results reported in our whitepaper and are included for backwards compatibility. However, the *-v1 datasets have improved metadata:
 * `infos/action_log_probs`: The log-probabilities for actions in the dataset. (medium/expert datasets only).
 * `infos/qpos`, `infos/qvel`: Environment state information.
 * `metadata/policy/*`: Contains the weights of the policy used to collect the data. (medium/expert datasets only)
