@@ -105,7 +105,6 @@ The *-v0 datasets were used to generate the results reported in our whitepaper a
 
 The *-v0 datasets were used to generate the results reported in our whitepaper and are included for backwards compatibility. However, the *-v1 datasets have improved metadata:
 * `infos/action_log_probs`: The log-probabilities for actions in the dataset. (medium/expert datasets only).
-* `infos/qpos`, `infos/qvel`: Environment state information.
 * `metadata/policy/*`: Contains the weights of the policy used to collect the data. (medium/expert datasets only)
 
 # Flow
