@@ -77,6 +77,8 @@ The *-v0 datasets were used to generate the results reported in our whitepaper a
 * `infos/action_log_probs`: The log-probabilities for actions in the dataset. (expert dataset only).
 * Assorted information providing full environment state (`infos/qpos`, `infos/qvel`, and task-specific fields)
 * `metadata/policy/*`: Contains the weights of the policy used to collect the data. (expert dataset only)
+As well as some bugfixes to the dataset.
+* The *-human tasks now have timeouts set when the demonstrations end, rather than at the maximum horizon of the environment.
 
 # Gym
 | Task name     | 
@@ -105,7 +107,10 @@ The *-v0 datasets were used to generate the results reported in our whitepaper a
 
 The *-v0 datasets were used to generate the results reported in our whitepaper and are included for backwards compatibility. However, the *-v1 datasets have improved metadata:
 * `infos/action_log_probs`: The log-probabilities for actions in the dataset. (medium/expert datasets only).
+* `infos/qpos` and `infos/qvel`: State information
 * `metadata/policy/*`: Contains the weights of the policy used to collect the data. (medium/expert datasets only)
+As well as some bugfixes:
+* All trajectories now timeout at 1000 steps.
 
 # Flow
 | Task name     | 
