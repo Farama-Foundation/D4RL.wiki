@@ -16,7 +16,7 @@ Download the pre-trained antmaze policy here: http://rail.eecs.berkeley.edu/data
 
 Command: 
 ```
-python scripts/generation/generate_ant_maze_datasets.py --maze <u-maze/big-maze/hardest-maze> --policy_file ant_hierarch_pol.pkl
+python scripts/generation/generate_ant_maze_datasets.py --maze <umaze/medium/large> --policy_file ant_hierarch_pol.pkl
 ```
 
 # Gym-MuJoCo/Gym-Bullet
