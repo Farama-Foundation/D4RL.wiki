@@ -84,29 +84,29 @@ As well as some bugfixes to the dataset.
 # Gym
 | Task name     | 
 | ------------- | 
-| halfcheetah-random-v0/v1| 
-| halfcheetah-medium-v0/v1| 
-| halfcheetah-expert-v0/v1| 
-| halfcheetah-medium-replay-v0/v1| 
-| halfcheetah-medium-expert-v0/v1| 
-| walker2d-random-v0/v1| 
-| walker2d-medium-v0/v1| 
-| walker2d-expert-v0/v1| 
-| walker2d-medium-replay-v0/v1| 
-| walker2d-medium-expert-v0/v1| 
-| hopper-random-v0/v1| 
-| hopper-medium-v0/v1| 
-| hopper-expert-v0/v1| 
-| hopper-medium-replay-v0/v1| 
-| hopper-medium-expert-v0/v1| 
+| halfcheetah-random-v0/v2| 
+| halfcheetah-medium-v0/v2| 
+| halfcheetah-expert-v0/v2| 
+| halfcheetah-medium-replay-v0/v2| 
+| halfcheetah-medium-expert-v0/v2| 
+| walker2d-random-v0/v2| 
+| walker2d-medium-v0/v2| 
+| walker2d-expert-v0/v2| 
+| walker2d-medium-replay-v0/v2| 
+| walker2d-medium-expert-v0/v2| 
+| hopper-random-v0/v2| 
+| hopper-medium-v0/v2| 
+| hopper-expert-v0/v2| 
+| hopper-medium-replay-v0/v2| 
+| hopper-medium-expert-v0/v2| 
 
 - Random uses 1M samples from a randomly initialized policy.
 - Expert uses 1M samples from a policy trained to completion with SAC.
 - Medium uses 1M samples from a policy trained to approximately 1/3 the performance of the expert.
-- Medium-Replay uses the replay buffer of a policy trained up to the performance of the medium agent.
-- Medium-Expert uses a 50-50 split of medium and expert data (2M samples total).
+- Medium-Replay uses the replay buffer of a policy trained up to the performance of the medium agent. Timeouts in this dataset are not always marked when the agent reaches the max trajectory length, but rather when 1000 timesteps have been sampled for a particular training iteration.
+- Medium-Expert uses a 50-50 split of medium and expert data (slightly less than 2M samples total).
 
-The *-v0 datasets were used to generate the results reported in our whitepaper and are included for backwards compatibility. However, the *-v1 datasets have improved metadata:
+The *-v0 datasets were used to generate the results reported in our whitepaper and are included for backwards compatibility. However, the *-v2 datasets have improved metadata:
 * `infos/action_log_probs`: The log-probabilities for actions in the dataset. (medium/expert datasets only).
 * `infos/qpos` and `infos/qvel`: State information
 * `metadata/policy/*`: Contains the weights of the policy used to collect the data. (medium/expert datasets only)
