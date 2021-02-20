@@ -11,7 +11,7 @@
 | maze2d-medium-dense-v1 | 
 | maze2d-large-dense-v1 | 
 
-The Maze2D domain involves moving force-actuated ball (along the X and Y axis) to a fixed target location. The observation consists of the (x, y) location and velocities.
+The Maze2D domain involves moving force-actuated ball (along the X and Y axis) to a fixed target location. The observation consists of the (x, y) location and velocities. The dataset consists of one continuous trajectory of the agent navigating to random goal locations, and thus has no terminal states. However, for the purposes of being able to split the trajectory into smaller subtrajectories, we use the timeout field to denote instances when the randomly selected navigation goal has been reached.
 
 The four maze layouts are shown below (from left to right: open, umaze, medium large):
 <img src="https://github.com/rail-berkeley/offline_rl/blob/assets/assets/mazes_filmstrip.png" width="500"/>
