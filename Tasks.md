@@ -99,6 +99,12 @@ As well as some bugfixes to the dataset.
 | hopper-expert-v0/v2| 
 | hopper-medium-replay-v0/v2| 
 | hopper-medium-expert-v0/v2| 
+| ant-random-v0/v2| 
+| ant-medium-v0/v2| 
+| ant-expert-v0/v2| 
+| ant-medium-replay-v0/v2| 
+| ant-medium-expert-v0/v2| 
+
 
 - Random uses 1M samples from a randomly initialized policy.
 - Expert uses 1M samples from a policy trained to completion with SAC.
